@@ -1,0 +1,207 @@
+/* ------------------------------------------------------------------ */
+/* Hero — overrides style.css defaults for the landing page           */
+/* ------------------------------------------------------------------ */
+
+.hero {
+    padding: 4rem 2rem 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 860px;
+    margin: 0 auto;
+    gap: 3rem;
+    /* reset grid from style.css */
+    grid-template-columns: unset;
+}
+
+.hero-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Badge */
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--accent-light);
+    color: var(--accent);
+    font-size: 0.875rem;
+    font-weight: 500;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    margin-bottom: 1.75rem;
+    border: 1px solid rgba(26, 71, 42, 0.18);
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+.hero-badge-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+}
+
+/* Title */
+
+.hero-title {
+    font-size: clamp(2.75rem, 6vw, 4.25rem);
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+
+.hero-title-accent {
+    color: var(--accent);
+    font-style: normal;
+}
+
+/* Subtitle */
+
+.hero-subtitle {
+    max-width: 540px;
+    margin-bottom: 2.25rem;
+}
+
+/* CTA buttons */
+
+.btn-hero {
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.8rem 2rem;
+    border-radius: var(--radius-md);
+}
+
+/* ------------------------------------------------------------------ */
+/* Browser mockup                                                      */
+/* ------------------------------------------------------------------ */
+
+.hero-mockup {
+    width: 100%;
+    max-width: 780px;
+}
+
+.mockup-window {
+    background: #f0ede8;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    box-shadow: 0 8px 48px rgba(0, 0, 0, 0.08);
+}
+
+.mockup-titlebar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0.7rem 1rem;
+}
+
+.mockup-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.mockup-dot-red    { background: #FF5F57; }
+.mockup-dot-yellow { background: #FFBD2E; }
+.mockup-dot-green  { background: #28C840; }
+
+.mockup-body {
+    padding: 1rem 1.25rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+/* Stat cards */
+
+.mockup-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+}
+
+.mockup-stat-card {
+    background: #ffffff;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    padding: 1rem 1.25rem;
+    text-align: left;
+}
+
+.mstat-label {
+    font-size: 0.8rem;
+    color: var(--ink-muted);
+    margin-bottom: 0.3rem;
+}
+
+.mstat-value {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    color: var(--ink);
+    line-height: 1.1;
+    margin-bottom: 0.3rem;
+}
+
+.mstat-change {
+    font-size: 0.8rem;
+    color: var(--ink-muted);
+}
+
+.mstat-change--danger  { color: var(--danger); }
+.mstat-change--success { color: var(--accent); }
+
+/* Category bars */
+
+.mockup-bars {
+    background: #ffffff;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.mbar-row {
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    align-items: center;
+    gap: 1rem;
+}
+
+.mbar-label {
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+    text-align: right;
+}
+
+.mbar-track {
+    height: 8px;
+    background: #e8e5e0;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.mbar {
+    height: 100%;
+    border-radius: 999px;
+}
+
+.mbar--orange { background: #C17F24; }
+.mbar--blue   { background: #5b7fa6; }
+.mbar--purple { background: #7C6CA8; }
+
+/* ------------------------------------------------------------------ */
+/* Responsive                                                          */
+/* ------------------------------------------------------------------ */
+
+@media (max-width: 600px) {
+    .mockup-stats { grid-template-columns: 1fr; }
+    .hero-actions { flex-direction: column; align-items: stretch; }
+    .btn-hero { text-align: center; }
+}
